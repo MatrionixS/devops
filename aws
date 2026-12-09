@@ -1,5 +1,5 @@
 //describe all vpcs
-aws ec2 describe-vpcs
+aws --endpoint-url=http://localhost:4566 ec2 describe-vpcs
 //describe all security groups or group by id parameter
 aws --endpoint-url=http://localhost:4566 ec2 describe-security-groups (optional --group-ids someId)
 //add firewall for security group
